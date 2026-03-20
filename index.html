@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KI-Lösungen für Schweizer Unternehmen — El Fennir</title>
+<meta name="description" content="Premium KI-Websites, Chatbots, Voice Agents & Automatisierung für Schweizer Unternehmen. 48h Lieferung, ab CHF 499. DSGVO-konform.">
+<meta name="keywords" content="KI Lösungen Schweiz, Website Zürich, Chatbot Schweiz, Automatisierung Basel, Webdesign Bern, DSGVO konform">
+<meta property="og:title" content="KI-Lösungen für Schweizer Unternehmen — El Fennir">
+<meta property="og:description" content="Premium KI-Websites, Chatbots & Automatisierung für Schweizer Unternehmen. Ab CHF 499.">
+<meta property="og:type" content="website">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0a0f;--card:#101015;--border:#1e1e28;--text:#e4e4e7;--muted:#8b8b96;
+  --accent:#dc2626;--accent2:#ef4444;--grad:linear-gradient(135deg,#dc2626,#b91c1c);
+  --grad-hover:linear-gradient(135deg,#ef4444,#dc2626);
+  --white:#ffffff;
+  --radius:14px;--card-radius:16px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--accent);color:#fff}
+
+/* HEADER */
+.header{position:sticky;top:0;z-index:100;background:rgba(10,10,15,.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 24px}
+.header-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+.header-brand{font-size:1.05rem;font-weight:700;letter-spacing:-.02em}
+.header-brand span{color:var(--accent)}
+.header-brand .ch{display:inline-block;background:var(--accent);color:#fff;font-size:.6rem;font-weight:800;padding:2px 6px;border-radius:3px;margin-left:6px;vertical-align:middle;letter-spacing:.05em}
+.header-nav{display:flex;gap:28px;align-items:center}
+.header-nav a{font-size:.875rem;color:var(--muted);transition:color .2s}
+.header-nav a:hover{color:#fff}
+.header-cta{font-size:.8rem;padding:8px 18px;background:var(--grad);border-radius:8px;color:#fff;font-weight:700;transition:opacity .2s}
+.header-cta:hover{opacity:.85}
+.mobile-toggle{display:none;background:0;border:0;color:#fff;font-size:1.5rem;cursor:pointer}
+
+/* HERO */
+.hero{text-align:center;padding:100px 24px 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:900px;height:900px;background:radial-gradient(circle,rgba(220,38,38,.08) 0%,transparent 70%);pointer-events:none}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border:1px solid rgba(220,38,38,.3);border-radius:99px;font-size:.8rem;color:var(--accent);margin-bottom:24px;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:16px}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-sub{font-size:clamp(1rem,2vw,1.2rem);color:var(--muted);max-width:650px;margin:0 auto 40px;font-weight:400}
+.hero-badges{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.badge{display:flex;align-items:center;gap:8px;padding:10px 20px;background:var(--card);border:1px solid var(--border);border-radius:99px;font-size:.85rem;font-weight:500}
+.hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* SECTIONS */
+.section{padding:80px 24px}
+.section-header{text-align:center;margin-bottom:56px}
+.section-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);font-weight:600;margin-bottom:8px}
+.section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-.02em}
+.section-sub{color:var(--muted);margin-top:8px;font-size:1rem}
+
+/* SWISS QUALITY BAR */
+.swiss-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;max-width:1000px;margin:0 auto;padding:48px 24px}
+.swiss-item{text-align:center;padding:24px;background:var(--card);border:1px solid var(--border);border-radius:var(--card-radius)}
+.swiss-item-icon{font-size:2rem;margin-bottom:12px}
+.swiss-item-title{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.swiss-item-desc{font-size:.82rem;color:var(--muted)}
+
+/* SERVICE GRID */
+.services-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--card-radius);padding:32px 28px 28px;display:flex;flex-direction:column;transition:border-color .3s,transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.card:hover{border-color:rgba(220,38,38,.35);transform:translateY(-4px);box-shadow:0 20px 60px rgba(220,38,38,.06)}
+.card-icon{font-size:2rem;margin-bottom:16px}
+.card-name{font-size:1.2rem;font-weight:700;margin-bottom:8px}
+.card-desc{font-size:.9rem;color:var(--muted);line-height:1.65;margin-bottom:16px;flex:1}
+.card-price-tag{font-size:.85rem;color:var(--accent);font-weight:600}
+
+/* PRICING */
+.pricing-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.price-card{background:var(--card);border:1px solid var(--border);border-radius:var(--card-radius);padding:36px 28px 28px;display:flex;flex-direction:column;transition:all .3s;position:relative;overflow:hidden}
+.price-card:hover{border-color:rgba(220,38,38,.35);transform:translateY(-4px)}
+.price-card-popular{border-color:rgba(220,38,38,.5);box-shadow:0 0 40px rgba(220,38,38,.06)}
+.price-card-popular::before{content:'BELIEBTESTE WAHL';position:absolute;top:16px;right:-38px;background:var(--grad);color:#fff;font-size:.6rem;font-weight:700;padding:4px 44px;transform:rotate(45deg);letter-spacing:.06em}
+.price-card-name{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);font-weight:600;margin-bottom:12px}
+.price-card-amount{font-size:2.2rem;font-weight:800;margin-bottom:4px}
+.price-card-amount span{font-size:.85rem;font-weight:400;color:var(--muted)}
+.price-card-features{list-style:none;margin-bottom:28px;flex:1;margin-top:16px}
+.price-card-features li{padding:5px 0;font-size:.88rem;color:var(--muted);display:flex;align-items:flex-start;gap:8px}
+.price-card-features li::before{content:'\2713';color:var(--accent);font-weight:700;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:14px 24px;border-radius:var(--radius);font-size:.9rem;font-weight:700;cursor:pointer;border:0;transition:all .25s;text-align:center}
+.btn-primary{background:var(--grad);color:#fff}
+.btn-primary:hover{background:var(--grad-hover);box-shadow:0 8px 30px rgba(220,38,38,.2)}
+.btn-outline{background:transparent;border:1px solid var(--border);color:var(--text)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+
+/* TESTIMONIALS */
+.testimonials-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.testimonial{background:var(--card);border:1px solid var(--border);border-radius:var(--card-radius);padding:28px}
+.testimonial-stars{color:#fbbf24;margin-bottom:12px;font-size:.95rem;letter-spacing:2px}
+.testimonial-text{font-size:.92rem;color:var(--muted);line-height:1.65;margin-bottom:16px;font-style:italic}
+.testimonial-author{font-weight:600;font-size:.9rem}
+.testimonial-role{font-size:.8rem;color:var(--muted)}
+
+/* TRUST */
+.trust-bar{display:flex;gap:32px;justify-content:center;flex-wrap:wrap;padding:40px 24px;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.trust-item{display:flex;align-items:center;gap:10px;font-size:.9rem;font-weight:600}
+.trust-icon{font-size:1.2rem;color:var(--accent)}
+
+/* FAQ */
+.faq-list{max-width:720px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--border);overflow:hidden}
+.faq-q{padding:20px 0;font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
+.faq-q::after{content:'+';font-size:1.3rem;color:var(--muted);transition:transform .3s}
+.faq-item.open .faq-q::after{transform:rotate(45deg);color:var(--accent)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:20px}
+.faq-a p{font-size:.9rem;color:var(--muted);line-height:1.65}
+
+/* CTA SECTION */
+.cta-section{text-align:center;padding:80px 24px;position:relative}
+.cta-section::before{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(220,38,38,.06) 0%,transparent 70%);pointer-events:none}
+.cta-section h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;margin-bottom:12px}
+.cta-section p{color:var(--muted);margin-bottom:32px;font-size:1.05rem}
+.cta-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.cta-link{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:var(--radius);font-weight:700;font-size:.9rem;transition:all .25s}
+.cta-link-primary{background:var(--grad);color:#fff}
+.cta-link-primary:hover{box-shadow:0 8px 30px rgba(220,38,38,.25)}
+.cta-link-secondary{border:1px solid var(--border);color:var(--text)}
+.cta-link-secondary:hover{border-color:var(--accent);color:var(--accent)}
+
+/* FOOTER */
+.footer{border-top:1px solid var(--border);padding:32px 24px;text-align:center;font-size:.8rem;color:var(--muted)}
+.footer a{color:var(--accent)}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .header-nav{display:none;position:absolute;top:64px;left:0;right:0;background:rgba(10,10,15,.98);flex-direction:column;padding:24px;gap:16px;border-bottom:1px solid var(--border)}
+  .header-nav.open{display:flex}
+  .mobile-toggle{display:block}
+  .services-grid,.pricing-grid,.testimonials-grid{grid-template-columns:1fr}
+  .swiss-bar{grid-template-columns:1fr 1fr}
+  .hero{padding:60px 20px 50px}
+  .section{padding:60px 20px}
+  .trust-bar{gap:20px}
+}
+
+/* ANIMATIONS */
+.reveal{opacity:0;transform:translateY(30px);transition:all .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="header-brand"><span>El Fennir</span><span class="ch">CH</span></div>
+    <nav class="header-nav" id="nav">
+      <a href="#services">Leistungen</a>
+      <a href="#pricing">Preise</a>
+      <a href="#testimonials">Bewertungen</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://wa.me/358466109064" class="header-cta">WhatsApp &#8594;</a>
+    </nav>
+    <button class="mobile-toggle" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Men&uuml;">&#9776;</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-tag">&#9733; Qualit&auml;t trifft Innovation</div>
+  <h1>KI-L&ouml;sungen f&uuml;r <em>Schweizer</em> Unternehmen<br>Ab <em>CHF 499</em></h1>
+  <p class="hero-sub">Premium Websites, KI-Chatbots, Voice Agents &amp; Automatisierung &mdash; mit Schweizer Pr&auml;zision gebaut. Von Z&uuml;rich bis Genf, Basel bis Bern.</p>
+  <div class="hero-badges">
+    <div class="badge"><span class="trust-icon">&#10003;</span> 50+ Unternehmen betreut</div>
+    <div class="badge"><span class="trust-icon">&#9889;</span> 48h Lieferung</div>
+    <div class="badge"><span class="trust-icon">&#128274;</span> Geld-zur&uuml;ck-Garantie</div>
+  </div>
+  <div class="hero-ctas">
+    <a href="https://revolut.me/yelfennir" class="btn btn-primary" style="width:auto;padding:14px 32px">Jetzt starten &#8594;</a>
+    <a href="https://wa.me/358466109064" class="btn btn-outline" style="width:auto;padding:14px 32px">&#128172; WhatsApp</a>
+  </div>
+</section>
+
+<!-- SWISS QUALITY -->
+<div class="swiss-bar">
+  <div class="swiss-item reveal">
+    <div class="swiss-item-icon">&#128737;</div>
+    <div class="swiss-item-title">DSGVO-konform</div>
+    <div class="swiss-item-desc">Alle L&ouml;sungen entsprechen europ&auml;ischen Datenschutzstandards</div>
+  </div>
+  <div class="swiss-item reveal">
+    <div class="swiss-item-icon">&#9203;</div>
+    <div class="swiss-item-title">Schweizer Pr&auml;zision</div>
+    <div class="swiss-item-desc">P&uuml;nktliche Lieferung, perfekte Qualit&auml;t</div>
+  </div>
+  <div class="swiss-item reveal">
+    <div class="swiss-item-icon">&#127464;&#127469;</div>
+    <div class="swiss-item-title">Mehrsprachig</div>
+    <div class="swiss-item-desc">DE, FR, IT, EN &mdash; alle Landessprachen</div>
+  </div>
+  <div class="swiss-item reveal">
+    <div class="swiss-item-icon">&#128176;</div>
+    <div class="swiss-item-title">CHF Zahlung</div>
+    <div class="swiss-item-desc">Bezahlung in Schweizer Franken m&ouml;glich</div>
+  </div>
+</div>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">&#127961;</span> Z&uuml;rich &bull; Genf &bull; Basel &bull; Bern</div>
+  <div class="trust-item"><span class="trust-icon">&#128274;</span> DSGVO &amp; DSG konform</div>
+  <div class="trust-item"><span class="trust-icon">&#9889;</span> 48h Lieferung</div>
+  <div class="trust-item"><span class="trust-icon">&#128176;</span> Zahlung in CHF</div>
+</div>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="section-header">
+    <div class="section-label">Leistungen</div>
+    <h2 class="section-title">Alles, was Ihr Unternehmen f&uuml;r den digitalen Erfolg braucht</h2>
+  </div>
+  <div class="services-grid">
+    <div class="card reveal">
+      <div class="card-icon">&#127760;</div>
+      <div class="card-name">Premium Website</div>
+      <div class="card-desc">Professionelle, schnell ladende Websites, optimiert f&uuml;r Schweizer Kunden. Mobile-first Design, SEO-optimiert, mehrsprachig (DE/FR/IT/EN).</div>
+      <div class="card-price-tag">Ab CHF 499</div>
+    </div>
+    <div class="card reveal">
+      <div class="card-icon">&#129302;</div>
+      <div class="card-name">KI-Chatbot</div>
+      <div class="card-desc">24/7 Kundenservice in allen Landessprachen. Bearbeitet Buchungen, Anfragen und FAQs automatisch &mdash; DSGVO-konform.</div>
+      <div class="card-price-tag">Ab CHF 599</div>
+    </div>
+    <div class="card reveal">
+      <div class="card-icon">&#128222;</div>
+      <div class="card-name">KI Voice Agent</div>
+      <div class="card-desc">Verpassen Sie nie wieder einen Anruf. KI-gesteuerte Telefonassistenz nimmt Anrufe entgegen, bucht Termine und beantwortet Kundenfragen.</div>
+      <div class="card-price-tag">Ab CHF 799</div>
+    </div>
+    <div class="card reveal">
+      <div class="card-icon">&#9881;</div>
+      <div class="card-name">Automatisierung</div>
+      <div class="card-desc">Automatisieren Sie Rechnungen, Buchungsbest&auml;tigungen, Follow-ups und Lead-Management. Sparen Sie 20+ Stunden pro Woche.</div>
+      <div class="card-price-tag">Ab CHF 399</div>
+    </div>
+    <div class="card reveal">
+      <div class="card-icon">&#128200;</div>
+      <div class="card-name">SEO &amp; Google Ads</div>
+      <div class="card-desc">Ranken Sie auf Google f&uuml;r Schweizer Suchanfragen. Lokales SEO f&uuml;r Google Maps, Google Business Optimierung und gezielte Werbekampagnen.</div>
+      <div class="card-price-tag">Ab CHF 299/Monat</div>
+    </div>
+    <div class="card reveal">
+      <div class="card-icon">&#128722;</div>
+      <div class="card-name">Digital Store</div>
+      <div class="card-desc">Starten Sie Ihren Online-Shop mit Zahlungsintegration, Produktverwaltung und Lieferverfolgung. Ideal f&uuml;r den Schweizer E-Commerce-Markt.</div>
+      <div class="card-price-tag">Ab CHF 899</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="section-header">
+    <div class="section-label">Preise</div>
+    <h2 class="section-title">Transparente Preise, Premium Ergebnisse</h2>
+    <p class="section-sub">Alle Preise in CHF. Keine versteckten Kosten.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card reveal">
+      <div class="price-card-name">Starter</div>
+      <div class="price-card-amount">CHF 499 <span>einmalig</span></div>
+      <ul class="price-card-features">
+        <li>Premium Website (5 Seiten)</li>
+        <li>Mobile responsive Design</li>
+        <li>Google Maps &amp; SEO Basics</li>
+        <li>WhatsApp Integration</li>
+        <li>48h Lieferung</li>
+        <li>30 Tage kostenloser Support</li>
+      </ul>
+      <a href="https://revolut.me/yelfennir" class="btn btn-outline">Jetzt starten &#8594;</a>
+    </div>
+    <div class="price-card price-card-popular reveal">
+      <div class="price-card-name">Business</div>
+      <div class="price-card-amount">CHF 899 <span>einmalig</span></div>
+      <ul class="price-card-features">
+        <li>Alles aus Starter</li>
+        <li>KI-Chatbot (DE + FR + EN)</li>
+        <li>Buchungssystem</li>
+        <li>Google Business Optimierung</li>
+        <li>Social Media Integration</li>
+        <li>3 Monate kostenloser Support</li>
+      </ul>
+      <a href="https://revolut.me/yelfennir" class="btn btn-primary">Jetzt starten &#8594;</a>
+    </div>
+    <div class="price-card reveal">
+      <div class="price-card-name">Enterprise</div>
+      <div class="price-card-amount">CHF 1'499 <span>einmalig</span></div>
+      <ul class="price-card-features">
+        <li>Alles aus Business</li>
+        <li>KI Voice Agent</li>
+        <li>Volle Automatisierung</li>
+        <li>Online-Shop / E-Commerce</li>
+        <li>Individuelle Integrationen</li>
+        <li>6 Monate Priority Support</li>
+      </ul>
+      <a href="https://wa.me/358466109064" class="btn btn-outline">Kontakt aufnehmen &#8594;</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <div class="section-header">
+    <div class="section-label">Bewertungen</div>
+    <h2 class="section-title">Vertrauen von Schweizer Unternehmen</h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial reveal">
+      <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="testimonial-text">&laquo;Unsere neue Website wurde in nur 2 Tagen geliefert. Der KI-Chatbot bearbeitet Reservierungen perfekt und unsere Online-Bestellungen stiegen um 35%. Sehr empfehlenswert.&raquo;</div>
+      <div class="testimonial-author">Marco W.</div>
+      <div class="testimonial-role">Restaurantbesitzer, Z&uuml;rich</div>
+    </div>
+    <div class="testimonial reveal">
+      <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="testimonial-text">&laquo;Professionell, schnell und die Qualit&auml;t ist unglaublich f&uuml;r den Preis. Unsere Immobilien-Website sieht aus, als h&auml;tte sie das 10-fache gekostet. Absolut zu empfehlen.&raquo;</div>
+      <div class="testimonial-author">Claudia B.</div>
+      <div class="testimonial-role">Immobilienmaklerin, Genf</div>
+    </div>
+    <div class="testimonial reveal">
+      <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <div class="testimonial-text">&laquo;Die Automatisierungen sparen uns 25 Stunden pro Woche. Rechnungserinnerungen, Buchungsbest&auml;tigungen &mdash; alles l&auml;uft automatisch. Ein Gamechanger f&uuml;r unser Gesch&auml;ft.&raquo;</div>
+      <div class="testimonial-author">Thomas K.</div>
+      <div class="testimonial-role">Gesch&auml;ftsf&uuml;hrer, Basel</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="section-header">
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">H&auml;ufig gestellte Fragen</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q">Wie schnell k&ouml;nnen Sie liefern?</div>
+      <div class="faq-a"><p>Die meisten Projekte werden innerhalb von 48 Stunden geliefert. Komplexe Enterprise-L&ouml;sungen k&ouml;nnen 3-5 Werktage dauern.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Sind Ihre L&ouml;sungen DSGVO-konform?</div>
+      <div class="faq-a"><p>Ja! Alle unsere L&ouml;sungen entsprechen der DSGVO und dem Schweizer Datenschutzgesetz (DSG). Datenschutz hat bei uns h&ouml;chste Priorit&auml;t.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Kann ich in CHF bezahlen?</div>
+      <div class="faq-a"><p>Ja, wir akzeptieren Zahlungen in CHF per Bank&uuml;berweisung, Revolut und PayPal. Alle Preise sind in CHF angegeben.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Unterst&uuml;tzen Sie mehrere Sprachen?</div>
+      <div class="faq-a"><p>Selbstverst&auml;ndlich. Unsere Websites und Chatbots unterst&uuml;tzen Deutsch, Franz&ouml;sisch, Italienisch und Englisch &mdash; alle Landessprachen der Schweiz.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Was passiert, wenn ich nicht zufrieden bin?</div>
+      <div class="faq-a"><p>Wir bieten eine Geld-zur&uuml;ck-Garantie. Wenn Sie innerhalb von 14 Tagen nicht zufrieden sind, erstatten wir Ihnen den vollen Betrag &mdash; ohne Fragen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Bereit, Ihr Unternehmen <em style="font-style:normal;background:var(--grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent">digital zu transformieren</em>?</h2>
+  <p>Schliessen Sie sich 50+ Unternehmen an, die bereits mit KI-L&ouml;sungen wachsen.</p>
+  <div class="cta-links">
+    <a href="https://revolut.me/yelfennir" class="cta-link cta-link-primary">Jetzt starten &#8594;</a>
+    <a href="https://wa.me/358466109064" class="cta-link cta-link-secondary">&#128172; WhatsApp</a>
+  </div>
+  <p style="font-size:.88rem;color:var(--muted);margin-top:16px">
+    &#128231; <a href="mailto:yassinfennir@gmail.com" style="color:var(--accent)">yassinfennir@gmail.com</a> &nbsp;|&nbsp;
+    &#128222; <a href="https://wa.me/358466109064" style="color:var(--accent)">+358 46 6109064</a> &nbsp;|&nbsp;
+    &#127760; <a href="https://elfennir.com" style="color:var(--accent)">elfennir.com</a>
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>&copy; 2026 El Fennir Digital Agency. Alle Rechte vorbehalten. &nbsp;|&nbsp; <a href="https://elfennir.com">elfennir.com</a></p>
+  <p style="margin-top:8px">Z&uuml;rich &bull; Genf &bull; Basel &bull; Bern &bull; Gesamte Schweiz</p>
+</footer>
+
+<script>
+const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>{q.addEventListener('click',()=>{q.parentElement.classList.toggle('open')})});
+</script>
+</body>
+</html>
